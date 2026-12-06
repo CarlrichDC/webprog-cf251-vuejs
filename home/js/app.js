@@ -3,7 +3,14 @@
 createApp({
   data() {
     return {
-      message: "CSS and Javascript in their own folders/files"
+      message: "Personal profile HTML and CSS copied to Vue.js repository"
     };
   }
 }).mount("#app");
+
+const cards = document.querySelectorAll(".bento-card");
+cards.forEach((card) => {
+  card.addEventListener("click", () => {
+    card.classList.toggle("border-light");
+  });
+});

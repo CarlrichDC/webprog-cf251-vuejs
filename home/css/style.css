@@ -1,6 +1,26 @@
-﻿body {
-  font-family: Arial, sans-serif;
-  margin: 2rem;
+﻿:root {
+  --bg-dark: #0e0b16;
+  --card-bg: #171224;
+  --card-border: #2c2142;
+  --accent-purple: #8b5cf6;
+  --accent-pink: #ec4899;
+  --text-main: #f3f0ff;
+  --text-muted: #a89ec4;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+.vue-banner {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 1rem;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
 }
 
 .msg {
@@ -8,5 +28,71 @@
   margin-top: 0.5rem;
   padding: 0.35rem 0.65rem;
   background-color: #86efac;
+  color: #0e0b16;
+  border-radius: 0.35rem;
   font-weight: bold;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.bento-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.bento-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-purple);
+}
+
+.span-2 {
+  grid-column: span 2;
+}
+
+.badge-custom {
+  background-color: rgba(139, 92, 246, 0.16);
+  color: #c4b5fd;
+  border: 1px solid rgba(139, 92, 246, 0.35);
+  font-weight: 500;
+}
+
+.badge-pink {
+  background-color: rgba(236, 72, 153, 0.16);
+  color: #f9a8d4;
+  border: 1px solid rgba(236, 72, 153, 0.35);
+  font-weight: 500;
+}
+
+.gallery-img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 0.65rem;
+  border: 1px solid var(--card-border);
+}
+
+.text-muted-custom {
+  color: var(--text-muted);
+}
+
+@media (max-width: 992px) {
+  .bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
+  .span-2 {
+    grid-column: span 1;
+  }
 }
