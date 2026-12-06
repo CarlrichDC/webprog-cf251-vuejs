@@ -4,20 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vue Hello World</title>
+  <link rel="stylesheet" href="css/style.css" />
   <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 2rem;
-    }
-    .msg {
-      display: inline-block;
-      margin-top: 0.5rem;
-      padding: 0.35rem 0.65rem;
-      background-color: #86efac;
-      font-weight: bold;
-    }
-  </style>
 </head>
 <body>
   <div id="app">
@@ -26,15 +14,6 @@
     <div class="msg">{{ message }}</div>
   </div>
 
-  <script>
-    const { createApp } = Vue;
-    createApp({
-      data() {
-        return {
-          message: "Hello World!"
-        };
-      }
-    }).mount("#app");
-  </script>
+  <script src="js/app.js"></script>
 </body>
 </html>

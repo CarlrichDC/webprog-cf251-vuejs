@@ -1,0 +1,12 @@
+﻿body {
+  font-family: Arial, sans-serif;
+  margin: 2rem;
+}
+
+.msg {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.35rem 0.65rem;
+  background-color: #86efac;
+  font-weight: bold;
+}
